@@ -1,0 +1,13 @@
+{
+  "name": "community-discussion-forum-realtime-chat",
+  "version": "1.0.0",
+  "description": "Full-stack MERN community discussion forum with real-time chat using Socket.IO.",
+  "scripts": {
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "dev-server": "cd server && npm run dev",
+    "dev-client": "cd client && npm run dev"
+  },
+  "keywords": ["mern", "socket.io", "forum", "chat", "mongodb", "react"],
+  "author": "Vaidehi Deore",
+  "license": "MIT"
+}
